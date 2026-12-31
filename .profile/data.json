@@ -1,5 +1,5 @@
 {
- "key": "fa586f86",
+ "key": "aaad4725",
  "stars": 16,
  "contributions": 1632,
  "repos": 64,
@@ -128,9 +128,13 @@
    {
     "c": 22,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
